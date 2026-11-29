@@ -33,18 +33,18 @@ A Krebs braucht aa amol a Pausn vo seina VM.
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="images/costa-brava.jpeg" alt="Da Claudl am Strand an da Costa Brava, in ana Badhosn mit Bloumen, mit Wasserball und Schwimmreifn">
+      <img src="images/costa-brava.jpeg" alt="Da Claudl am Strand an da Costa Brava, in ana Bodhosn mit Bloumen, mit Wasserball und Schwimmreifn">
     </td>
     <td width="50%" align="center">
       <img src="images/barcelona.jpeg" alt="Da Claudl z' Barcelona mit am Bier, er winkt nebn dem riesign Hummer am Hafn">
     </td>
   </tr>
   <tr>
-    <td align="center"><b>Costa Brava</b><br>D' Lederhosn hob i gega a Badhosn tauscht. Da Houd bleibt af.</td>
+    <td align="center"><b>Costa Brava</b><br>D' Lederhosn hob i gega a Bodhosn tauscht. Da Houd bleibt af.</td>
     <td align="center"><b>Barcelona</b><br>Bsuach bei mein großn Vettern am Hafn. Er is greßa, owa i bin da Scheanere.</td>
   </tr>
 </table>
 
 ---
 
-<p align="center"><i>Pfiat di – und merk da's: trau koam Krebs, der wo a Radler trinkt.</i> 🍺</p>
+<p align="center"><i>Pfiat di – und merk da's: trau koam Krebs, der wou a Radler trinkt.</i> 🍺</p>
